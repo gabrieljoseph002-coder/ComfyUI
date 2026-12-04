@@ -1,0 +1,10 @@
+scripts:
+  setup: .\scripts\setup.cmd
+
+environmentRecipes:
+  - id: comfyui-ghost-server
+    name: ComfyUI Ghost (Orca server)
+    create: .\scripts\orca-vm\ghost-server-create.cmd
+    destroy: none
+    timeoutSeconds:
+      create: 120
